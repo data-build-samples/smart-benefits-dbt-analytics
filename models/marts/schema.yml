@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_state_partner_kpis
+    description: "Curated monthly KPI dataset powering external state partner and internal finance Metabase dashboards."
+    columns:
+      - name: state_program_code
+        tests:
+          - not_null
+      - name: benefit_month
+        tests:
+          - not_null
+      - name: utilization_rate_pct
+        tests:
+          - not_null
